@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex proposal"] 1794305501.4643 "proposal.aux" "proposal.bbl" "proposal" 1794305508.74839 0
+["bibtex proposal"] 1794840031.01978 "proposal.aux" "proposal.bbl" "proposal" 1794840035.23428 0
   "./references.bib" 1794304300 7398 10b84e89fbb15c1fb4e1599241f11142 ""
   "D:/MikTek/bibtex/bst/bibtex/unsrt.bst" 1291864736 18030 1376b4b231b50c66211e47e42eda2875 ""
-  "proposal.aux" 1794305506 9951 c07862b8865e2d6622589f6357ee6184 "pdflatex"
+  "proposal.aux" 1794840033 9657 7db7ad22c7d2dc0bd994b1a99527d2d3 "pdflatex"
   (generated)
   "proposal.bbl"
   "proposal.blg"
   (rewritten before read)
-["pdflatex"] 1794305502.43364 "e:/Core/Public Directory/DraeigenLaboratory/DRA-CORE/Doc-repo/project/R1-(AG-EA)/proposal/proposal.tex" "proposal.pdf" "proposal" 1794305508.75067 0
+["pdflatex"] 1794840031.61242 "e:/Core/Public Directory/DraeigenLaboratory/DRA-CORE/Doc-repo/project/R1-(AG-EA)/proposal/proposal.tex" "proposal.pdf" "proposal" 1794840035.23502 0
   "C:/Users/Admin/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1780238419 6794477 1696acab82d42864081c62939ca5de18 ""
   "C:/Users/Admin/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1780630336 13970272 c701414afbbab97ca08066bbd641d817 ""
   "D:/MikTek/fonts/enc/dvips/lm/lm-ec.enc" 1256929440 2375 baa924870cfb487815765f9094cf3728 ""
@@ -150,13 +150,13 @@
   "D:/MikTek/tex/latex/tools/longtable.sty" 1748713680 15912 618223a798a4d829f4d8e1ccf24e518f ""
   "D:/MikTek/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "D:/MikTek/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "e:/Core/Public Directory/DraeigenLaboratory/DRA-CORE/Doc-repo/project/R1-(AG-EA)/proposal/proposal.tex" 1794305416 23083 4747f90356386b00c1fb585e8cbec1a3 ""
+  "e:/Core/Public Directory/DraeigenLaboratory/DRA-CORE/Doc-repo/project/R1-(AG-EA)/proposal/proposal.tex" 1794839845 22536 cb4db540b9c7f2ae922db12273a7a5a7 ""
   "epa.sty" 1794304316 4742 24474da0c1355d823e4dd74afc85cf68 ""
   "figure/cross_interaction.png" 1794305291 236935 3b67b9e2792ae67fd16154dc9acecf99 ""
-  "proposal.aux" 1794305506 9951 c07862b8865e2d6622589f6357ee6184 "pdflatex"
-  "proposal.bbl" 1794305502 3995 70db0461a9d86896fe85c1dd7a4169e5 "bibtex proposal"
-  "proposal.out" 1794305506 2756 a7f23728a6fdf0d546f352d4ffb743a5 "pdflatex"
-  "proposal.tex" 1794305416 23083 4747f90356386b00c1fb585e8cbec1a3 ""
+  "proposal.aux" 1794840033 9657 7db7ad22c7d2dc0bd994b1a99527d2d3 "pdflatex"
+  "proposal.bbl" 1794840031 3995 70db0461a9d86896fe85c1dd7a4169e5 "bibtex proposal"
+  "proposal.out" 1794840033 2624 13b75baba49232e1eb3799c70a330de7 "pdflatex"
+  "proposal.tex" 1794839845 22536 cb4db540b9c7f2ae922db12273a7a5a7 ""
   (generated)
   "proposal.aux"
   "proposal.log"

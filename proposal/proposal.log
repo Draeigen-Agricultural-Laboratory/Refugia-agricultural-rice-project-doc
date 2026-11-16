@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2026.6.5)  10 NOV 2026 19:11
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2026.6.5)  16 NOV 2026 23:40
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -682,7 +682,7 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
 LaTeX Font Info:    External font `mlmex10' loaded for size
 (Font)              <10.95> on input line 53.
-<figure/cross_interaction.png, id=79, 912.40875pt x 794.97pt>
+<figure/cross_interaction.png, id=75, 912.40875pt x 794.97pt>
 File: figure/cross_interaction.png Graphic file (type png)
 <use figure/cross_interaction.png>
 Package pdftex.def Info: figure/cross_interaction.png  used on input line 82.
@@ -713,14 +713,7 @@ File: ts1mlmr.fd 2021/01/11 v1.0 Font defs for mlmodern
 
 
 
-[5]
-
-
-
-[6
-
-
-] (proposal.bbl
+[5] (proposal.bbl
 Underfull \hbox (badness 5771) in paragraph at lines 33--39
 \T1/mlmr/m/n/10 (+20) Moraira, Shenghua Qian, Yongchuan Yang,
  []
@@ -757,7 +750,7 @@ See the caption package documentation for explanation.
 
 
 
-[7
+[6
 
 ] (proposal.aux)
  ***********
@@ -765,20 +758,20 @@ LaTeX2e <2025-06-01>
 L3 programming layer <2025-05-26>
  ***********
 Package rerunfilecheck Info: File `proposal.out' has not changed.
-(rerunfilecheck)             Checksum: A7F23728A6FDF0D546F352D4FFB743A5;2756.
+(rerunfilecheck)             Checksum: 13B75BABA49232E1EB3799C70A330DE7;2624.
  ) 
 Here is how much of TeX's memory you used:
- 17749 strings out of 468187
- 283616 string characters out of 5448668
- 840276 words of memory out of 5000000
- 45756 multiletter control sequences out of 15000+600000
+ 17744 strings out of 468187
+ 283577 string characters out of 5448668
+ 840243 words of memory out of 5000000
+ 45753 multiletter control sequences out of 15000+600000
  689333 words of font info for 175 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  85i,8n,93p,1312b,633s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <D:/MikTek/fonts/type1/public/mlmodern/mlmbx10.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmbx12.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmbx8.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmmi12.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmmi8.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmr10.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmr12.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmr8.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmri10.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmri12.pfb><D:/MikTek/fonts/type1/public/mlmodern/mlmsy10.pfb>
-Output written on proposal.pdf (7 pages, 403252 bytes).
+Output written on proposal.pdf (6 pages, 401186 bytes).
 PDF statistics:
- 237 PDF objects out of 1000 (max. 8388607)
- 58 named destinations out of 1000 (max. 500000)
- 32926 words of extra memory for PDF output out of 35830 (max. 10000000)
+ 227 PDF objects out of 1000 (max. 8388607)
+ 56 named destinations out of 1000 (max. 500000)
+ 32918 words of extra memory for PDF output out of 35830 (max. 10000000)
 
