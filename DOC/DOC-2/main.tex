@@ -3,95 +3,8 @@
 % 
 % ----------
 \documentclass[10pt,a4paper]{article}
-\usepackage{geometry}
-%\usepackage[utf8x]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[english]{babel}
-\usepackage[runin]{abstract}
-\usepackage{titling}
-\usepackage{listings}
-\usepackage{booktabs}
-\usepackage{mlmodern}
-%\usepackage{piton} % Without this enable, it might not work for the listing package. Switch to LuaLateX if you want to use this option, however. 
-\usepackage{fancyhdr}
-%\usepackage{helvet}
-\usepackage{csquotes}
-\usepackage{graphicx}
-\usepackage{blindtext}
-\usepackage{parskip}
-\usepackage{etoolbox}
-%\usepackage[scaled=0.90]{helvet} % Font 1
-%\usepackage[scaled=0.85]{beramono} % Font 2
-\usepackage{xcolor}
-\usepackage{hyperref}
-% Bibliography
-\usepackage[backend=biber,style=alphabetic]{biblatex}
-\addbibresource{bibb.bib} %Imports bibliography file
 
 \input{preamble.tex}
-
-% ----------
-% Variables
-% ----------
-
-\title{\textbf{Laboratory Standard Documentation Template}, v1  \\ {\small }} % Full title of your tech report
-\runningtitle{Personal documentations} % Short title
-\author{Fujimiya Amane (Bui Gia Khanh) \\ {\small Laboratory Principal Researcher}} % Full list of authors
-\runningauthor{Amane et al.} % Short list of authors
-\affiliation{} % Affiliation e.g. University or Company
-\department{Draeigen Research Laboratory \\ Core Research Group} % Department or Office
-\memoid{General-Sub-Serial-Additional Code} % ID of the tech report
-\theyear{Year} % year of the tech report
-\mydate{Full month, year} %the date
-\usepackage{tcolorbox}
-\usepackage{fancyvrb}
-
-\tcbuselibrary{minted,breakable,xparse,skins}
-
-\definecolor{bg}{gray}{0.95}
-%\DeclareTCBListing{mintedbox}{O{}m!O{}}{%
-%  breakable=true,
-%  listing engine=minted,
-%  listing only,
-%  minted language=#2,
-%  minted style=default,
-%  minted options={%
-%    linenos,
-%    gobble=0,
-%    breaklines=true,
-%    breakafter=,,
-%    fontsize=\small,
-%    numbersep=8pt,
-%    #1},
-%  boxsep=0pt,
-%  left skip=0pt,
-%  right skip=0pt,
-%  left=25pt,
-%  right=0pt,
-%  top=3pt,
-%  bottom=3pt,
-%  arc=5pt,
-%  leftrule=0pt,
-%  rightrule=0pt,
-%  bottomrule=2pt,
-%  toprule=2pt,
-%  colback=bg,
-%  colframe=orange!70,
-%  enhanced,
-%  overlay={%
-%    \begin{tcbclipinterior}
-%    \fill[orange!20!white] (frame.south west) rectangle ([xshift=20pt]frame.north west);
-%    \end{tcbclipinterior}},
-%  #3}
-
-% Python preset environment. 
-\newcommand{\pyobject}[1]{\fbox{\color{red}{\texttt{#1}}}}
-
-\NewDocumentCommand{\codeword}{v}{%
-\texttt{\textcolor{blue}{#1}}%
-}
-% Inline python highlighting (Might not look great, but eh)
-\lstset{language=Python,keywordstyle={\bfseries \color{blue}}}
 
 
 % ----------
@@ -102,17 +15,12 @@
 
 \begin{abstract}
     \noindent
-    This is a template for all standard if-not-listed 
-    
-    This is \textbf{version 1} of the template. Subjected to change. 
+    This is the founding document that determines the goal and target of Draeigen Agricultural Research Laboratory in general. 
 
-    \keywords{Keyword1, Keyword2, Keyword3}
+    \keywords{Founding document, administrative}
 \end{abstract}
 
 \vspace{2.5cm}
-
-
-
 \thispagestyle{firstpage}
 
 \pagebreak
@@ -123,33 +31,76 @@
 
 \newgeometry{} % Redefine geometries (normal margins)
 
-\section{Specification}
+\section{Information}
 \label{sec:spec}
 
-Provide specification details, metaprogramming. 
+Customary information about this document. 
+\subsection{Document code}
 
-\subsection{Document code, priority}
+Code \texttt{DOC-2}, this is the second ever standard document, and it is about the coding standard itself, which makes the code of this entire documents. Applicable later for all. 
 
-Provide document codes, additional document code, purpose, organization, authorship and anyone contributing to the report, identification of purpose (proposal, or research, indexing 01). Priority code, additional conditions. Does it override anything, or add to anything?
+\subsection{Issue}
 
-\subsection{Body of issue}
-
-Who issue, team or departmental attachment. Since this is a \textbf{structural document}, write down of which director or high-ranking member is responsible for this proposal template.  
+Fujimiya Amane (Bui Gia Khanh), founder and researcher. 
 
 \subsection{Date and Version}
 
-Version specification across versions, and similarly date of construction. \textbf{Do not remove old dates}, for versioning record. 
+%Version specification across versions, and similarly date of construction. \textbf{Do not remove old dates}, for versioning record. 
+
+Version 1, 28th December 2026.
 
 \section{Introduction}
 
+Documentation is the key, to every successful operations, and every successful iteration of literally, anything worth talking of. Thereby, a documentation \textbf{codification}, is of the premise on the most important to have. 
+
+This document then shall provide the basic intrinsic codification that would be used in the laboratory, up to the present time when this was written. It can be overridden if later editions call for, though you can fall back to the standard of this document. 
+
+\section{Document code}
+
+For \textit{documents and writing}, either \texttt{markdown} or \texttt{pdf-latex}, should it be, will follow the buckets list of the following. 
+
+\subsection{\texttt{DOC}}
+
+Most general bucket reserves for any form of \textit{document, writing}, sometimes inquiry (like asking what happens, asking of cataloguing questions), note on something, unrelated stuffs, organization, opportunities, something interesting to lay hands on, and even links, or resources notes. As well as \textbf{commentary}, but it depends on where do you want it. Under those scopes, documents will be assigned \texttt{DOC-X}, until given other opportunities. 
+
+\subsection{\texttt{LITREV}}
+
+Anything of literature review. Same as \texttt{DOC}, we use \texttt{LITREV-X}. 
+
+\subsection{\texttt{PROP}}
+
+Proposals and the like, including \textbf{research proposal}, \textbf{action proposal} (for example, request and cataloguing jobs or any activities), and \textbf{logistics or report proposal}, all types as long it belongs to requesting, at least, or charting out a plan. Same code, \texttt{PROP-X}. 
+
+\subsection{\texttt{REPORT} and \texttt{RES}}
+
+This belongs to two categories: \textbf{research/non-research report} and \textbf{research documents/paper}. So far as we differentiate of the two, we can see: 
+\begin{enumerate}
+    \item \textbf{Research and non-research report} comes out when someone wants to make a structural inquiry on anything. Or example, synthesis, reviews, derivations, calculations, expansions, insights, analysis, maybe sometimes critiques and most of the time, experiments and step-wise jobs. Essentially speaking, a single-experiment or milestone record is the job for reports. Just think of it as \textbf{one work, no matter what} that is big or small, and be recorded. Then it belongs to report. 
+    \item Then, \textbf{research/document/paper} revolves around \textbf{general synthesis and advancements} of those reports or its own original logistics, for example, all the jobs the reports can do but is drafted and written in the form of a research paper, thus we say they are \textbf{self-sufficient research paper} rather than \textit{linked research papers} which depends on and synthesis, unifies a cluster and make a comprehensive claim or structure from that cluster. In general, the distinction between \textbf{document} and \textbf{paper} here is only for the matter of \textit{vendor} - where it belongs to and where you target it, if journal and overreaching into the public, then paper, if not, then document. 
+\end{enumerate}
+Tagging rules are the same, just \texttt{RES-X} and \texttt{REPORT-X}. 
+\subsection{Enumeration rules}
+
+The enumeration rules are simple and it depends on your choice of indexing. 
+\begin{itemize}
+    \item Every document tiering is \textit{with child and child and child hierarchy}, so if a report, \texttt{REPORT-4}, has sub-report in concerns or breakdown and further inquiry, it would be \texttt{REPORT-4-1}. If something like that exists for the sub-report, i.e. a sub-sub-report, then we hve \texttt{REPORT-4-1-1}, and so on. The maximum nested hierarchy for any particular root-level tower is \textbf{5 layers and no more}, for better navigation. 
+    \item For \texttt{X}, if you use Roman numerals, we restrict it up to \texttt{XL} (40). Same applied for smaller numeral Roman. 
+    \item For alternative to numbering, you can actually use \textbf{words}, from A to Z, i.e. 26 letter and 26 entries.
+    \item Normal numbering is infinite, but aside from \texttt{root} level, then the cap is \textbf{200} documents range. 
+    \item For normal numbering,  you can specify a cap, for example, writing \texttt{REPORT-X-44(60)} establishes the maximal ground for the 2nd layer, that it contains only 60 documents max.  
+\end{itemize}
+This is to enforce \textbf{closure} on contents - choosing indexing forces you to of course, choose the range and planning of how many documents you want this to go. 
+\section{Non-document code}
+
+For now, all non-document code tag specification raises under \texttt{NDOC}, because we have not literally targeted any output. 
 
 
-
+Same as above, \texttt{NDOC} will have codes \texttt{NDOC-X} and follows the same enumeration rules. 
 \clearpage
 
 \section*{Acknowledgements (optional)}
 
-Thanks again to \textbf{Person 1} and \textbf{Affiliation A} for their financial support. Thanks \textbf{Person 2}, \textbf{Person 3}, etc. for their participation in drafting this document. Further information. 
+Thanks again for participation of Draco (Rafli Harris Nasution) in the creation of Draeigen Laboratory. 
 
 % ----------
 % Bibliography
@@ -160,29 +111,31 @@ Thanks again to \textbf{Person 1} and \textbf{Affiliation A} for their financial
 
 \appendix
 
-\section{An appendix}
+\section{Appendix}
 
-Appendix to more information. Analysis, cost process, etc. 
+None information to add. 
 
-\section{Another appendix}
-
-\subsection*{Subsectioning in appendix}
-
-Some more text, and a list:
-
-\blindenumerate
-
-
-
-\section{Citations}
-Items that are cited: \textit{The \LaTeX\ Companion} book \cite{latexcompanion} together with Einstein's journal paper \cite{einstein} and Dirac's book \cite{dirac}---which are physics-related items. Next, citing two of Knuth's books: \textit{Fundamental Algorithms} \cite{knuth-fa} and \textit{The Art of Computer Programming} \cite{knuthwebsite}.
-
-
-Remember to change this to your respective bibliography. Usually, the file that holds the bibliography in the path is \texttt{bibb.bib}, so beware of that. The below part where there is \texttt{printbibliography} does it work - it prints the bibliography. Cite them using the \texttt{cite} key seen in the above citation. 
-
-\medskip
-
-\printbibliography %Prints bibliography
+%Appendix to more information. Analysis, cost process, etc. 
+%
+%\section{Another appendix}
+%
+%\subsection*{Subsectioning in appendix}
+%
+%Some more text, and a list:
+%
+%\blindenumerate
+%
+%
+%
+%\section{Citations}
+%Items that are cited: \textit{The \LaTeX\ Companion} book \cite{latexcompanion} %together with Einstein's journal paper \cite{einstein} and Dirac's book \cite%{dirac}---which are physics-related items. Next, citing two of Knuth's books: %\textit{Fundamental Algorithms} \cite{knuth-fa} and \textit{The Art of Computer %Programming} \cite{knuthwebsite}.
+%
+%
+%Remember to change this to your respective bibliography. Usually, the file that %holds the bibliography in the path is \texttt{bibb.bib}, so beware of that. The %below part where there is \texttt{printbibliography} does it work - it prints the %bibliography. Cite them using the \texttt{cite} key seen in the above citation. 
+%
+%\medskip
+%
+%\printbibliography %Prints bibliography
 
 
 \end{document}
